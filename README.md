@@ -1,1 +1,1 @@
-# Omranv7
+Omran Store modern cart version. Upload all files to GitHub main branch. style.css and script.js are in root, no assets folder needed.
